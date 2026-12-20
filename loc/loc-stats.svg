@@ -11,14 +11,14 @@
   <rect x="10" y="10" width="635" height="3" fill="url(#accent-gradient)" rx="1"/>
 
   <text x="40" y="52" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="28" font-weight="700" fill="#ffffff">
-    163,082
+    182,432
   </text>
   <text x="40" y="74" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="12" fill="#ffffff">
     LINES OF CODE
   </text>
 
   <text x="615" y="52" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="22" font-weight="600" fill="#ffffff" text-anchor="end">
-    1,679
+    2,004
   </text>
   <text x="615" y="70" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff" text-anchor="end">
     FILES
@@ -31,99 +31,99 @@
   </text>
 
   <text x="40" y="150" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="12" fill="#ffffff">
-    JSON
+    Python
   </text>
   <rect x="175" y="139" width="315" height="14" fill="#21262d" rx="3"/>
-  <rect x="175" y="139" width="315.0" height="14" fill="#b30000" rx="3" opacity="0.85"/>
+  <rect x="175" y="139" width="315.0" height="14" fill="#0080FF" rx="3" opacity="0.85"/>
   <text x="505" y="150" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff">
-    40,251
+    47,270
   </text>
   <text x="620" y="150" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff" text-anchor="end">
-    24.7%
+    25.9%
   </text>
 
   <text x="40" y="176" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="12" fill="#ffffff">
-    Python
+    JSON
   </text>
   <rect x="175" y="165" width="315" height="14" fill="#21262d" rx="3"/>
-  <rect x="175" y="165" width="293.21271521204443" height="14" fill="#0080FF" rx="3" opacity="0.85"/>
+  <rect x="175" y="165" width="297.3941188914745" height="14" fill="#b30000" rx="3" opacity="0.85"/>
   <text x="505" y="176" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff">
-    37,467
+    44,628
   </text>
   <text x="620" y="176" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff" text-anchor="end">
-    23.0%
+    24.5%
   </text>
 
   <text x="40" y="202" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="12" fill="#ffffff">
     TypeScript
   </text>
   <rect x="175" y="191" width="315" height="14" fill="#21262d" rx="3"/>
-  <rect x="175" y="191" width="232.41335618990834" height="14" fill="#00CED1" rx="3" opacity="0.85"/>
+  <rect x="175" y="191" width="230.7556589803258" height="14" fill="#00CED1" rx="3" opacity="0.85"/>
   <text x="505" y="202" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff">
-    29,698
+    34,628
   </text>
   <text x="620" y="202" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff" text-anchor="end">
-    18.2%
+    19.0%
   </text>
 
   <text x="40" y="228" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="12" fill="#ffffff">
     Java
   </text>
   <rect x="175" y="217" width="315" height="14" fill="#21262d" rx="3"/>
-  <rect x="175" y="217" width="108.67034359394798" height="14" fill="#b07219" rx="3" opacity="0.85"/>
+  <rect x="175" y="217" width="92.53416543262111" height="14" fill="#b07219" rx="3" opacity="0.85"/>
   <text x="505" y="228" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff">
     13,886
   </text>
   <text x="620" y="228" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff" text-anchor="end">
-    8.5%
+    7.6%
   </text>
 
   <text x="40" y="254" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="12" fill="#ffffff">
     JavaScript
   </text>
   <rect x="175" y="243" width="315" height="14" fill="#21262d" rx="3"/>
-  <rect x="175" y="243" width="93.47246031154505" height="14" fill="#FFD700" rx="3" opacity="0.85"/>
+  <rect x="175" y="243" width="79.59297651787604" height="14" fill="#FFD700" rx="3" opacity="0.85"/>
   <text x="505" y="254" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff">
     11,944
   </text>
   <text x="620" y="254" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff" text-anchor="end">
-    7.3%
+    6.5%
   </text>
 
   <text x="40" y="280" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="12" fill="#ffffff">
     Dart
   </text>
   <rect x="175" y="269" width="315" height="14" fill="#21262d" rx="3"/>
-  <rect x="175" y="269" width="56.05686815234404" height="14" fill="#58a6ff" rx="3" opacity="0.85"/>
+  <rect x="175" y="269" width="47.73312883435583" height="14" fill="#58a6ff" rx="3" opacity="0.85"/>
   <text x="505" y="280" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff">
     7,163
   </text>
   <text x="620" y="280" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff" text-anchor="end">
-    4.4%
+    3.9%
   </text>
 
   <text x="40" y="306" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="12" fill="#ffffff">
     CSS
   </text>
   <rect x="175" y="295" width="315" height="14" fill="#21262d" rx="3"/>
-  <rect x="175" y="295" width="52.33956920324961" height="14" fill="#563d7c" rx="3" opacity="0.85"/>
+  <rect x="175" y="295" width="45.0342712079543" height="14" fill="#563d7c" rx="3" opacity="0.85"/>
   <text x="505" y="306" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff">
-    6,688
+    6,758
   </text>
   <text x="620" y="306" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff" text-anchor="end">
-    4.1%
+    3.7%
   </text>
 
   <text x="40" y="332" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="12" fill="#ffffff">
     Kotlin
   </text>
   <rect x="175" y="321" width="315" height="14" fill="#21262d" rx="3"/>
-  <rect x="175" y="321" width="46.830140866065435" height="14" fill="#F18E33" rx="3" opacity="0.85"/>
+  <rect x="175" y="321" width="39.8764544108314" height="14" fill="#F18E33" rx="3" opacity="0.85"/>
   <text x="505" y="332" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff">
     5,984
   </text>
   <text x="620" y="332" font-family="'Ubuntu', 'Helvetica', 'Arial', sans-serif" font-size="11" fill="#ffffff" text-anchor="end">
-    3.7%
+    3.3%
   </text>
 
   <text x="635" y="383" font-family="'SF Mono', 'Monaco', 'Courier New', monospace" font-size="10" fill="#00FFFF" text-anchor="end">
